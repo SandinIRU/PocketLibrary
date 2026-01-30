@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "312617786455",
+    "project_id": "pocket-library-fb1a5",
+    "storage_bucket": "pocket-library-fb1a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:312617786455:android:8091062576364807635712",
+        "android_client_info": {
+          "package_name": "com.example.pocketlibrary"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBE9uC6782hMufmhzcX4pxizUUZLQEy0v8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
